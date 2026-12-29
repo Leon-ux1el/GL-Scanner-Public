@@ -1,0 +1,1 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.gl.scanner.tests"><uses-sdk android:minSdkVersion="26" android:targetSdkVersion="28"/><application android:label="GL Scanner verification"/><instrumentation android:name="com.gl.scanner.ScannerInstrumentation" android:targetPackage="com.gl.scanner"/></manifest>

@@ -1,0 +1,27 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.gl.scanner'
+    compileSdk 35
+    buildToolsVersion '35.0.0'
+    defaultConfig { applicationId 'com.gl.scanner'; minSdk 26; targetSdk 35; versionCode 11; versionName 'S011 1.10'; ndk { abiFilters 'arm64-v8a' } }
+    androidResources { noCompress += ['onnx'] }
+    testOptions { unitTests.includeAndroidResources = true }
+    signingConfigs { local { storeFile file('../signing/gl-scanner.jks'); storePassword System.getenv("GL_SIGN_STORE_PASSWORD"); keyAlias 'glscanner'; keyPassword System.getenv("GL_SIGN_KEY_PASSWORD") } }
+    buildTypes { release { signingConfig signingConfigs.local; minifyEnabled false } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+
+dependencies {
+    implementation files('libs/opencv-4.12.0-arm64.aar')
+    implementation files('libs/onnxruntime-1.23.2-arm64.aar')
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.14.1'
+}
+// Test SDK downloads use the same proxy as Gradle when one is configured.
+tasks.withType(Test).configureEach {
+    ['http.proxyHost','http.proxyPort','https.proxyHost','https.proxyPort'].each { key ->
+        def value = System.getProperty(key)
+        if (value) systemProperty key, value
+    }
+}
+

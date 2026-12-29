@@ -1,0 +1,137 @@
+{
+  "repository": "https://github.com/daniruiz/flat-remix",
+  "revision": "d9d882860c3284c255898eabf7ba6135960ad38a",
+  "conversion": "SVG to 192x192 transparent PNG with CairoSVG",
+  "icons": [
+    {
+      "kind": "camera",
+      "requested": "Flat-Remix-Blue-Dark/apps/scalable/camera-photo.svg",
+      "resolved": "Flat-Remix-Blue-Dark/apps/scalable/camera-photo.svg"
+    },
+    {
+      "kind": "gallery",
+      "requested": "Flat-Remix-Blue-Dark/apps/scalable/org.xfce.ristretto.svg",
+      "resolved": "Flat-Remix-Blue-Dark/apps/scalable/multimedia-photo-viewer.svg"
+    },
+    {
+      "kind": "quality",
+      "requested": "Flat-Remix-Blue-Dark/apps/scalable/preferences-system.svg",
+      "resolved": "Flat-Remix-Blue-Dark/apps/scalable/preferences-system.svg"
+    },
+    {
+      "kind": "archive",
+      "requested": "Flat-Remix-Blue-Dark/places/scalable/folder-documents.svg",
+      "resolved": "Flat-Remix-Blue-Dark/places/scalable/folder-documents.svg"
+    },
+    {
+      "kind": "texts",
+      "requested": "Flat-Remix-Blue-Dark/apps/scalable/accessories-text-editor.svg",
+      "resolved": "Flat-Remix-Blue-Dark/apps/scalable/accessories-text-editor.svg"
+    },
+    {
+      "kind": "ocr",
+      "requested": "Flat-Remix-Blue-Dark/apps/scalable/gimagereader.svg",
+      "resolved": "Flat-Remix-Blue-Dark/apps/scalable/ocrfeeder.svg"
+    },
+    {
+      "kind": "pdf",
+      "requested": "Flat-Remix-Blue-Dark/apps/scalable/application-pdf.svg",
+      "resolved": "Flat-Remix-Blue-Dark/apps/scalable/acroread.svg"
+    },
+    {
+      "kind": "trash",
+      "requested": "Flat-Remix-Blue-Dark/places/scalable/user-trash.svg",
+      "resolved": "Flat-Remix-Blue-Dark/places/scalable/user-trash.svg"
+    },
+    {
+      "kind": "share",
+      "requested": "Flat-Remix-Blue-Dark/actions/24/document-share.svg",
+      "resolved": "Flat-Remix-Blue-Dark/actions/24/document-share.svg"
+    },
+    {
+      "kind": "download",
+      "requested": "Flat-Remix-Blue-Dark/actions/24/document-save.svg",
+      "resolved": "Flat-Remix-Blue-Dark/actions/24/document-save.svg"
+    },
+    {
+      "kind": "copy",
+      "requested": "Flat-Remix-Blue-Dark/actions/24/edit-copy.svg",
+      "resolved": "Flat-Remix-Blue-Dark/actions/24/edit-copy.svg"
+    },
+    {
+      "kind": "back",
+      "requested": "Flat-Remix-Blue-Dark/actions/24/go-previous.svg",
+      "resolved": "Flat-Remix-Blue-Dark/actions/24/go-previous.svg"
+    },
+    {
+      "kind": "up",
+      "requested": "Flat-Remix-Blue-Dark/actions/24/go-up.svg",
+      "resolved": "Flat-Remix-Blue-Dark/actions/24/go-up.svg"
+    },
+    {
+      "kind": "down",
+      "requested": "Flat-Remix-Blue-Dark/actions/24/go-down.svg",
+      "resolved": "Flat-Remix-Blue-Dark/actions/24/go-down.svg"
+    },
+    {
+      "kind": "check",
+      "requested": "Flat-Remix-Blue-Dark/actions/24/dialog-ok-apply.svg",
+      "resolved": "Flat-Remix-Blue-Dark/actions/24/object-select.svg"
+    },
+    {
+      "kind": "rotate",
+      "requested": "Flat-Remix-Blue-Dark/actions/24/object-rotate-right.svg",
+      "resolved": "Flat-Remix-Blue-Dark/actions/24/object-rotate-right.svg"
+    },
+    {
+      "kind": "auto",
+      "requested": "Flat-Remix-Blue-Dark/actions/24/image-auto-adjust.svg",
+      "resolved": "Flat-Remix-Blue-Dark/actions/24/autocorrection.svg"
+    },
+    {
+      "kind": "crop",
+      "requested": "Flat-Remix-Blue-Dark/actions/24/transform-crop.svg",
+      "resolved": "Flat-Remix-Blue-Dark/actions/24/transform-crop.svg"
+    },
+    {
+      "kind": "edit",
+      "requested": "Flat-Remix-Blue-Dark/actions/24/document-edit.svg",
+      "resolved": "Flat-Remix-Blue-Dark/actions/24/edit.svg"
+    },
+    {
+      "kind": "flash",
+      "requested": "Flat-Remix-Blue-Dark/actions/24/xfpm-brightness-lcd.svg",
+      "resolved": "Flat-Remix-Blue-Dark/actions/24/xfpm-brightness-lcd.svg"
+    },
+    {
+      "kind": "color",
+      "requested": "Flat-Remix-Blue-Dark/actions/24/color-management.svg",
+      "resolved": "Flat-Remix-Blue-Dark/actions/24/color-management.svg"
+    },
+    {
+      "kind": "gray",
+      "requested": "Flat-Remix-Blue-Dark/actions/24/color-picker-grey.svg",
+      "resolved": "Flat-Remix-Blue-Dark/actions/24/color-picker-grey.svg"
+    },
+    {
+      "kind": "bw",
+      "requested": "Flat-Remix-Blue-Dark/actions/24/contrast.svg",
+      "resolved": "Flat-Remix-Blue-Dark/actions/24/contrast.svg"
+    },
+    {
+      "kind": "light",
+      "requested": "Flat-Remix-Blue-Dark/actions/24/image-auto-adjust.svg",
+      "resolved": "Flat-Remix-Blue-Dark/actions/24/autocorrection.svg"
+    },
+    {
+      "kind": "open",
+      "requested": "Flat-Remix-Blue-Dark/actions/24/document-open.svg",
+      "resolved": "Flat-Remix-Blue-Dark/actions/24/document-open.svg"
+    },
+    {
+      "kind": "eye",
+      "requested": "Flat-Remix-Blue-Dark/actions/24/view-preview.svg",
+      "resolved": "Flat-Remix-Blue-Dark/actions/24/view-preview.svg"
+    }
+  ]
+}

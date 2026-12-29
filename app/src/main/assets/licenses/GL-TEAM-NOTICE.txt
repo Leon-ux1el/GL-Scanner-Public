@@ -1,0 +1,4 @@
+GL Scanner
+Copyright 2026 GL TEAM (GANS + LEON)
+
+Original GL TEAM code is licensed under Apache License 2.0. Third-party OCR models, libraries, fonts and icons retain their respective licenses and attribution. See licenses/ and app/src/main/assets/licenses/.

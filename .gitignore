@@ -1,0 +1,20 @@
+# Local secrets and build outputs
+/signing/
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+.env
+.env.*
+local.properties
+.gradle/
+.idea/
+**/build/
+out/
+*.apk
+*.aab
+*.log
+*.wire
+__pycache__/

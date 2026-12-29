@@ -1,0 +1,7 @@
+package com.gl.scanner;
+import org.junit.Test;import static org.junit.Assert.*;
+public class EasyCaptureTest {
+ @Test public void offCentrePointCanCompleteWithoutMovingPhone(){AutoCaptureGate gate=new AutoCaptureGate();boolean[] done=new boolean[4];float[] dots={.25f,.25f,.75f,.25f,.75f,.75f,.25f,.75f};for(int t=0;t<1200;t+=300)assertEquals(-1,gate.update(dots,done,t,0));assertEquals(0,gate.update(dots,done,1200,0));done[0]=true;assertEquals(-1,gate.update(dots,done,2800,1));for(int t=3100;t<4000;t+=300)gate.update(dots,done,t,1);assertEquals(1,gate.update(dots,done,4000,1));}
+ @Test public void jitterCalibrationIsBoundedAndRejectsSweepingMotion(){FixationCalibration calibration=new FixationCalibration();float[] base={.25f,.25f,.75f,.25f,.75f,.75f,.25f,.75f};for(int i=0;i<13;i++){float[] dots=base.clone();for(int j=0;j<dots.length;j++)dots[j]+=(i%2==0?.003f:-.003f);calibration.add(dots,i*230);}assertTrue(calibration.count()>=12);assertTrue(calibration.step()>=.02&&calibration.step()<=.045);assertTrue(calibration.drift()<=.075);float[] moved=base.clone();for(int j=0;j<moved.length;j++)moved[j]+=.2f;assertFalse(calibration.add(moved,13*230));assertEquals(0,calibration.count());}
+ @Test public void focusAreaFollowsDisplayedPointThroughRotation(){int[] a=CameraPolicy.focusArea(.25f,.75f,90);assertArrayEquals(new int[]{320,320,680,680},a);for(int rotation:new int[]{0,90,180,270})for(float x:new float[]{0,.25f,1})for(float y:new float[]{0,.75f,1}){int[] r=CameraPolicy.focusArea(x,y,rotation);assertTrue(r[0]>=-1000&&r[1]>=-1000&&r[2]<=1000&&r[3]<=1000);}}
+}
